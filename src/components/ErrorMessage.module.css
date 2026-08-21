@@ -1,0 +1,28 @@
+.errorContainer {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.errorText {
+  margin: 0 0 0.75rem 0;
+  font-weight: 500;
+}
+
+.retryButton {
+  background-color: #b91c1c;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1.25rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.retryButton:hover {
+  background-color: #991b1b;
+}

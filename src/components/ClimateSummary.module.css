@@ -1,0 +1,65 @@
+.summaryContainer {
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.cityName {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #111827;
+}
+
+.condition {
+  font-size: 0.95rem;
+  color: #2563eb;
+  font-weight: 600;
+  background-color: #eff6ff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.85rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  background-color: #f9fafb;
+  border: 1px solid #f0f1f3;
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+}
+
+.cardLabel {
+  font-size: 0.78rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.cardValue {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.lastUpdated {
+  margin: 1rem 0 0 0;
+  font-size: 0.82rem;
+  color: #6b7280;
+}

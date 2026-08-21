@@ -1,0 +1,26 @@
+.selectorWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #fff;
+  min-width: 180px;
+  cursor: pointer;
+}
+
+.select:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+}
